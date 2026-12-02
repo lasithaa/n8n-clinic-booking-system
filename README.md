@@ -150,4 +150,4 @@ WEBHOOK_URL=https://<your-tunnel>.trycloudflare.com/ n8n start
 
 ## 👤 Author
 
-**[Lasitha Akalanka]**: [LinkedIn](https://www.linkedin.com/in/lasitha-bandara-a90a9b241/) · [GitHub](https://github.com/lasithaa)
+Lasitha Akalanka: [LinkedIn](https://www.linkedin.com/in/lasitha-bandara-a90a9b241/) · [GitHub](https://github.com/lasithaa)
