@@ -1,0 +1,2 @@
+Booking ID,Submitted At,Name,Email,Phone,Preferred Date,Time Slot,Service,Message,Status
+1001,2026-12-01 10:15,Test Patient,test.patient@example.com,0700000000,2026-12-05,10:00 - 11:00,Vaccination,Sample booking,Confirmed
